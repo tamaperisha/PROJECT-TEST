@@ -16,29 +16,24 @@
         height: 100%;
         overflow: hidden;
         background: #000;
-        display: flex;
-        align-items: center;
-        justify-content: center;
       }
       #unity-canvas {
         width: 100vw;
-        height: 56.25vw; /* Rasio 16:9 mengikuti lebar */
-        max-height: 100vh;
-        max-width: 177.78vh; /* Rasio 16:9 mengikuti tinggi agar tidak terpotong */
+        height: 100vh;
         display: block;
-        background: #000;
+        background: url('Build/PROJECT IRX.jpg') center / cover;
       }
     </style>
   </head>
   <body>
     <canvas id="unity-canvas" tabindex="-1"></canvas>
-    <script src="Build/BuildLagi.loader.js"></script>
+    <script src="Build/PROJECT IRX.loader.js"></script>
     <script>
       createUnityInstance(document.querySelector("#unity-canvas"), {
         arguments: [],
-        dataUrl: "Build/BuildLagi.data.unityweb",
-        frameworkUrl: "Build/BuildLagi.framework.js.unityweb",
-        codeUrl: "Build/BuildLagi.wasm.unityweb",
+        dataUrl: "Build/PROJECT IRX.data.unityweb",
+        frameworkUrl: "Build/PROJECT IRX.framework.js.unityweb",
+        codeUrl: "Build/PROJECT IRX.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "PetualanganKalimat",
         productName: "PROJECTFYP-2",
